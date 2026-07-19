@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My First Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:white;
+    text-align:center;
+}
+
+nav{
+    padding:25px;
+}
+
+nav h2{
+    font-size:30px;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+p{
+    max-width:650px;
+    color:#d1d5db;
+    font-size:22px;
+    margin-bottom:35px;
+}
+
+button{
+    padding:16px 34px;
+    font-size:18px;
+    border:none;
+    border-radius:999px;
+    background:#3b82f6;
+    color:white;
+    cursor:pointer;
+    transition:.25s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#2563eb;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:60px 20px;
+}
+
+.card{
+    width:280px;
+    background:rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:25px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+footer{
+    padding:40px;
+    color:#cbd5e1;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h2>🚀 My Website</h2>
+</nav>
+
+<section class="hero">
+
+<h1>Hello!</h1>
+
+<p>
+This is my first website built with HTML, CSS and JavaScript.
+Hosted for free using GitHub Pages.
+</p>
+
+<button onclick="hello()">
+Click Me
+</button>
+
+</section>
+
+<section class="cards">
+
+<div class="card">
+<h3>⚡ Fast</h3>
+<p>Loads instantly.</p>
+</div>
+
+<div class="card">
+<h3>📱 Responsive</h3>
+<p>Works on phones, tablets and computers.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Beautiful</h3>
+<p>Easy to customize.</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 My Website
+</footer>
+
+<script>
+
+function hello(){
+    alert("🎉 Your website works!");
+}
+
+</script>
+
+</body>
+</html>
